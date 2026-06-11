@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SmartRTO Guard</title>
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>SmartRTO Guard</h1>
+
+    <div class="nav">
+        <a href="/">Home</a>
+        <a href="/dashboard">Dashboard</a>
+        <a href="/history">History</a>
+    </div>
+
+    <input id="pincode" placeholder="Pincode">
+
+    <select id="payment">
+        <option value="COD">COD</option>
+        <option value="Prepaid">Prepaid</option>
+    </select>
+
+    <input id="orders"
+           type="number"
+           placeholder="Total Orders">
+
+    <input id="rto"
+           type="number"
+           placeholder="Previous RTOs">
+
+    <textarea id="address"
+              placeholder="Customer Address"></textarea>
+
+    <button onclick="checkRisk()">
+        Analyze Risk
+    </button>
+
+    <div id="result"></div>
+
+</div>
+
+<script src="{{ url_for('static', filename='js/app.js') }}"></script>
+
+</body>
+</html>
